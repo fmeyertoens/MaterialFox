@@ -4,12 +4,12 @@
       @media (-moz-windows-accent-color-in-titlebar: 0) {
         &:not(:-moz-lwtheme):not([privatebrowsingmode='temporary']) {
           background-color: #dee1e6 !important;
-          color: #3c4043 !important;
+          color: #404040 !important;
         }
 
         &:not(:-moz-lwtheme):not([privatebrowsingmode='temporary']):-moz-window-inactive {
           background-color: #e7eaed !important;
-          color: #666a6d !important;
+          color: #6a6a6a !important;
         }
       }
     }

@@ -13,10 +13,10 @@
   --mf-secondary-color: light-dark(hsl(0, 0%, 90%), hsl(0, 0%, 30%));
   --mf-secondary-color-hover: light-dark(hsl(0, 0%, 85%), hsl(0, 0%, 36%));
   --mf-secondary-color-active: light-dark(hsl(0, 0%, 80%), hsl(0, 0%, 41%));
-  --mf-on-secondary-color: light-dark(hsl(225, 6%, 13%), #fff);
+  --mf-on-secondary-color: light-dark(hsl(0, 0%, 13%), #fff);
 
-  --mf-primary-text-color: light-dark(hsl(217, 4%, 39%), #fff);
-  --mf-primary-text-hover-color: light-dark(hsl(225, 6%, 13%), #fff);
+  --mf-primary-text-color: light-dark(hsl(0, 0%, 39%), #fff);
+  --mf-primary-text-hover-color: light-dark(hsl(0, 0%, 13%), #fff);
 
   --mf-background-color-canvas: light-dark(#fff, hsl(0, 0%, 22%));
   --mf-background-color-canvas-dark: light-dark(hsl(0, 0%, 92%), hsl(0, 0%, 13%));
@@ -106,7 +106,7 @@
   --link-color: var(--mf-primary-color) !important;
 
   --toolbar-background-color: var(--mf-background-color-canvas) !important;
-  --toolbar-color: light-dark(#606368, #fff) !important;
+  --toolbar-color: var(--mf-primary-text-color) !important;
 
   --toolbox-background-color: var(--mf-background-color-canvas-dark) !important;
   --toolbox-border-bottom-color: var(--mf-background-color-canvas-dark-hover) !important;

@@ -1,11 +1,11 @@
 @media (-moz-windows-compositor) and (-moz-windows-default-theme) and (-moz-windows-accent-color-in-titlebar: 0) {
   :root[tabsintitlebar]:not(:-moz-lwtheme):not([privatebrowsingmode=temporary]) {
     background-color: #dee1e6 !important;
-    color: #3c4043 !important;
+    color: #404040 !important;
   }
   :root[tabsintitlebar]:not(:-moz-lwtheme):not([privatebrowsingmode=temporary]):-moz-window-inactive {
     background-color: #e7eaed !important;
-    color: #666a6d !important;
+    color: #6a6a6a !important;
   }
 }
 #navigator-toolbox :is(toolbar, #nav-bar-customization-target):not(#toolbar-menubar) {

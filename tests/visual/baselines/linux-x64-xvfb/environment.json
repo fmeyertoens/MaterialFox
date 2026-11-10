@@ -1,5 +1,5 @@
 {
-  "firefox": "159.0 (build 20261022150525)",
+  "firefox": "159.0.1 (build 20261102144711)",
   "os": "Linux x86-64",
   "backend": "xvfb",
   "locale": "en-US",
