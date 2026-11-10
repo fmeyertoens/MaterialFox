@@ -1,6 +1,7 @@
 .urlbarView-row {
   padding: 0 !important;
   border-radius: 0 !important;
+  transition: background-color var(--mf-hover-transition-duration) var(--ease-basic) !important;
 }
 
 .urlbarView-row-inner {

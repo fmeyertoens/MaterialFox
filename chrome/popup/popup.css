@@ -38,6 +38,13 @@ menupopup > menu > menupopup {
 }
 
 menu,
+menuitem,
+.subviewbutton,
+.unified-extensions-item-menu-button > .toolbarbutton-icon {
+  transition: background-color var(--mf-hover-transition-duration) var(--ease-basic) !important;
+}
+
+menu,
 menuitem {
   --panel-border-radius: 0 !important;
 }

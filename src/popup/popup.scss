@@ -47,6 +47,14 @@ menupopup {
 }
 
 menu,
+menuitem,
+.subviewbutton,
+// the hover background is drawn on the icon instead of the button
+.unified-extensions-item-menu-button > .toolbarbutton-icon {
+  transition: background-color var(--mf-hover-transition-duration) var(--ease-basic) !important;
+}
+
+menu,
 menuitem {
   --panel-border-radius: 0 !important;
 

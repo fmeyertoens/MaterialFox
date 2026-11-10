@@ -50,3 +50,8 @@ html|moz-button.searchmode-switcher {
     transition: background-color 0.2s var(--ease-basic) !important;
   }
 }
+
+dialog::part(dialog-button),
+html|panel-item::part(button) {
+  transition: background-color var(--mf-hover-transition-duration) var(--ease-basic) !important;
+}

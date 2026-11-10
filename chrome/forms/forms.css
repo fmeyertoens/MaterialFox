@@ -1,3 +1,8 @@
+:is(panel, dialog) button,
+.button-background[part~=button] {
+  transition: background-color var(--mf-hover-transition-duration) var(--ease-basic) !important;
+}
+
 .autocomplete-richlistitem[selected] {
   background-color: var(--mf-primary-color) !important;
   color: var(--mf-on-primary-color) !important;

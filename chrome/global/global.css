@@ -19,7 +19,7 @@ toolbarbutton.bookmark-item:not(.subviewbutton),
 #scrollbutton-up[part=scrollbutton-up]:not(.menupopup-scrollbutton),
 #scrollbutton-down[part=scrollbutton-down]:not(.menupopup-scrollbutton) {
   transition-property: background-color, background-size, fill-opacity !important;
-  transition-duration: 0.3s !important;
+  transition-duration: var(--mf-hover-transition-duration) !important;
   transition-timing-function: var(--ease-basic), var(--ease-out), var(--ease-basic) !important;
   fill: currentColor !important;
   fill-opacity: 0 !important;
