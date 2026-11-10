@@ -1,6 +1,6 @@
 .autocomplete-richlistitem[selected] {
   background-color: var(--mf-primary-color) !important;
-  color: var(--mf-primary-text-color) !important;
+  color: var(--mf-on-primary-color) !important;
 }
 
 /*# sourceMappingURL=forms.css.map */

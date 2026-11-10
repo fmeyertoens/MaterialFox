@@ -4,6 +4,10 @@
   --mf-primary-color-lighter: hsl(219, 75%, 60%);
   --mf-primary-color-very-light: hsl(219, 80%, 65%);
   --mf-on-primary-color: #fff;
+  --mf-secondary-color: light-dark(hsl(0, 0%, 90%), hsl(0, 0%, 30%));
+  --mf-secondary-color-hover: light-dark(hsl(0, 0%, 85%), hsl(0, 0%, 36%));
+  --mf-secondary-color-active: light-dark(hsl(0, 0%, 80%), hsl(0, 0%, 41%));
+  --mf-on-secondary-color: light-dark(hsl(225, 6%, 13%), #fff);
   --mf-primary-text-color: light-dark(hsl(217, 4%, 39%), #fff);
   --mf-primary-text-hover-color: light-dark(hsl(225, 6%, 13%), #fff);
   --mf-background-color-canvas: light-dark(#fff, hsl(0, 0%, 22%));
@@ -81,13 +85,13 @@
   --button-background-color-active: var(--toolbarbutton-background-color-active) !important;
   --button-background-color-primary: var(--mf-primary-color) !important;
   --button-border-color-primary: var(--mf-primary-color) !important;
-  --button-text-color-primary: var(--mf-primary-text-color) !important;
+  --button-text-color-primary: var(--mf-on-primary-color) !important;
   --button-background-color-primary-hover: var(--mf-primary-color-lighter) !important;
   --button-border-color-primary-hover: var(--mf-primary-color-lighter) !important;
-  --button-text-color-primary-hover: var(--mf-primary-text-color) !important;
+  --button-text-color-primary-hover: var(--mf-on-primary-color) !important;
   --button-background-color-primary-active: var(--mf-primary-color-very-light) !important;
   --button-border-color-primary-active: var(--mf-primary-color-very-light) !important;
-  --button-text-color-primary-active: var(--mf-primary-text-color) !important;
+  --button-text-color-primary-active: var(--mf-on-primary-color) !important;
   --mf-urlbarview-border-radius: 14px;
   --urlbar-input-container-border-width: 2px !important;
   --urlbar-input-container-padding: 0 !important;
@@ -95,6 +99,35 @@
   --urlbarview-background-color-selected: var(--mf-primary-color) !important;
   --urlbarview-text-color-selected: var(--mf-on-primary-color) !important;
   --urlbarview-text-color-action: var(--mf-primary-color) !important;
+}
+:host:is(dialog), :host :is(panel, dialog),
+:root:is(dialog),
+:root :is(panel, dialog) {
+  --button-border: var(--border-width) solid transparent !important;
+  --button-border-color: transparent !important;
+  --button-border-color-hover: transparent !important;
+  --button-border-color-active: transparent !important;
+  --button-border-color-selected: transparent !important;
+  --button-border-color-disabled: transparent !important;
+  --button-background-color: var(--mf-secondary-color) !important;
+  --button-background-color-hover: var(--mf-secondary-color-hover) !important;
+  --button-background-color-active: var(--mf-secondary-color-active) !important;
+  --button-background-color-selected: var(--mf-secondary-color-active) !important;
+  --button-background-color-disabled: var(--mf-secondary-color) !important;
+  --button-text-color: var(--mf-on-secondary-color) !important;
+  --button-text-color-hover: var(--mf-on-secondary-color) !important;
+  --button-text-color-active: var(--mf-on-secondary-color) !important;
+  --button-text-color-disabled: var(--mf-on-secondary-color) !important;
+}
+:host:is(dialog) #appMenu-zoom-controls, :host :is(panel, dialog) #appMenu-zoom-controls,
+:root:is(dialog) #appMenu-zoom-controls,
+:root :is(panel, dialog) #appMenu-zoom-controls {
+  --button-background-color: var(--mf-background-color-canvas) !important;
+  --button-background-color-hover: var(--toolbarbutton-background-color-hover) !important;
+  --button-background-color-active: var(--toolbarbutton-background-color-active) !important;
+  --button-text-color: currentColor !important;
+  --button-text-color-hover: currentColor !important;
+  --button-text-color-active: currentColor !important;
 }
 :host[privatebrowsingmode=temporary] :is(#urlbar, #searchbar),
 :root[privatebrowsingmode=temporary] :is(#urlbar, #searchbar) {
@@ -161,11 +194,11 @@
 @-moz-document url("chrome://browser/content/places/bookmarkProperties.xhtml"), url("chrome://browser/content/places/bookmarkProperties2.xhtml") {
   :root[dialogroot], :root[dialogroot] dialog {
     --in-content-primary-button-background: var(--mf-primary-color) !important;
-    --in-content-primary-button-text-color: var(--mf-primary-text-color) !important;
+    --in-content-primary-button-text-color: var(--mf-on-primary-color) !important;
     --in-content-primary-button-background-hover: var(--mf-primary-color-lighter) !important;
-    --in-content-primary-button-text-color-hover: var(--mf-primary-text-color) !important;
+    --in-content-primary-button-text-color-hover: var(--mf-on-primary-color) !important;
     --in-content-primary-button-background-active: var(--mf-primary-color-very-light) !important;
-    --in-content-primary-button-text-color-active: var(--mf-primary-text-color) !important;
+    --in-content-primary-button-text-color-active: var(--mf-on-primary-color) !important;
   }
 }
 

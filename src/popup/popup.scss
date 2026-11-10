@@ -56,7 +56,7 @@ menuitem {
 
   &:where([_moz-menuactive]:not([disabled='true'])) {
     color: var(--mf-primary-text-hover-color) !important;
-    background-color: var(--button-background-color-hover) !important;
+    background-color: var(--toolbarbutton-background-color-hover) !important;
   }
 }
 
