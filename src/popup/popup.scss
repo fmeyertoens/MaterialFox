@@ -2,6 +2,8 @@
 
 menupopup,
 panel {
+  --panel-border-radius: var(--popup-border-radius) !important;
+
   // overwrite default .2
   --panel-shadow: 0 0 var(--panel-shadow-margin) hsla(0, 0%, 0%, 0.4) !important;
 
